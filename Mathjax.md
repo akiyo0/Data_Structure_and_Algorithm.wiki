@@ -33,13 +33,13 @@ $$e^{i\theta}=cos\theta+\sin\theta i\tag{1}$$
 $$\mathrm{d};\prime$$
 
 ## 矩阵
-> $$
-> \begin{matrix} 
-> 1 & 2 & 3 \\
-> 4 & 5 & 6 \\
-> 7 & 8 & 9 \
-> end{matrix}
-> $$
+`$$
+\begin{matrix}
+1 & 2 & 3 \\
+4 & 5 & 6 \\
+7 & 8 & 9
+end{matrix}
+$$`
 
 $$
 \begin{matrix}
@@ -48,3 +48,52 @@ $$
 7 & 8 & 9 
 \end{matrix}
 $$
+
+`$$
+\left[
+\begin{matrix}
+1 & 2 & 3 \\
+4 & 5 & 6 \\
+7 & 8 & 9 
+\end{matrix} \right]\tag{2}
+$$`
+
+$$
+\left[
+\begin{matrix}
+1 & 2 & 3 \\\\
+4 & 5 & 6 \\\\
+7 & 8 & 9 
+\end{matrix} \right]\tag{2}
+$$
+
+
+## 希腊字符 Greek alphabet
+|大写|Markdown|小写|Markdown
+|--|-----|--|-----|
+|$A$|A|$\alpha$|\alpha|
+|$B$|B|$\beta$|\beta
+|$\Gamma$|\Gamma|$\gamma$|\gamma
+|$\Delta$|\Delta|$\delta$|\delta
+|$E$|E|$\epsilon$|\epsilon
+|||$\varepsilon$|\varepsilon
+|$Z$|Z|$\zeta$|\zeta
+|$H$|H|$\eta$|\eta
+|$\Theta$|\Theta|$\theta$|\theta
+|$I$|I|$\iota$|\iota
+|$K$|K|$\kappa$|\kappa
+|$\Theta$|\Lambda|$\lambda$|\lambda
+|$M$|M|$\mu$|\mu
+|$N$|N|$\nu$|\nu
+|$\Xi$|\Xi|$\xi$|\xi
+|$O$|O|$\omicron$|\omicron
+|$\Pi$|\Pi|$\pi$|\pi
+|$P$|P|$\rho$|\rho
+|$\Sigma$|\Sigma|$\sigma$|\sigma
+|$T$|T|$\tau$|\tau
+|$\Upsilon$|\Upsilon|$\upsilon$|\upsilon
+|$\Phi$|\Phi|$\phi$|\phi|
+|||$\varphi$|\varphi|
+|$X$|X|$\chi$|\chi|
+|$\Psi$|\Psi|$\psi$|\psi|
+|$\Omega$|\Omega|$\omega$|\omega|
