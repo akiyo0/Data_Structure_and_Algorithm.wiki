@@ -55,7 +55,7 @@ $$
 1 & 2 & 3 \\
 4 & 5 & 6 \\
 7 & 8 & 9 
-\end{matrix} \right]\tag{2}
+\end{matrix} \right]
 $$`
 
 $$
@@ -64,7 +64,7 @@ $$
 1 & 2 & 3 \\\\
 4 & 5 & 6 \\\\
 7 & 8 & 9 
-\end{matrix} \right]\tag{2}
+\end{matrix} \right]
 $$
 
 
