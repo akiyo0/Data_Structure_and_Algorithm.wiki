@@ -158,3 +158,9 @@ $$
 
 ## 其他符号
 <img src="https://github.com/carlylezqy/Machine_Learning/blob/master/image/%E5%85%B6%E4%BB%96%E7%AC%A6%E5%8F%B7.png">
+
+## 参考页面
+https://blog.csdn.net/jyfu2_12/article/details/79207643
+https://blog.csdn.net/jmh1996/article/details/78289915
+https://blog.csdn.net/testcs_dn/article/details/44229085
+https://segmentfault.com/a/1190000007261752
