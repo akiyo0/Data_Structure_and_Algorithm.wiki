@@ -67,6 +67,7 @@ $$
 \end{matrix} \right]
 $$
 
+## 箭头
 |算式|Markdown|算式|Markdown|
 |--|-----|--|-----|
 |$\leftarrow$|\leftarrow|$\longleftarrow$|\longleftarrow|
@@ -77,14 +78,27 @@ $$
 |$\Leftrightarrow$|\Leftrightarrow|$\Longleftrightarrow$|\Longleftrightarrow|
 |$\mapsto$|\mapsto|$\longmapsto$|\longmapsto|
 |$\hookleftarrow$|\hookleftarrow|$\hookrightarrow$|\hookrightarrow|
-|$\ueftharpoonup$|\ueftharpoonup|$\rightharpoonup$|\rightharpoonup|
+|$\leftharpoonup$|\leftharpoonup|$\rightharpoonup$|\rightharpoonup|
 |$\leftharpoondown$|\leftharpoondown|$\rightharpoondown$|\rightharpoondown|
 |$\rightleftharpoons$|\rightleftharpoons|$\iff$|\iff|
-|$\uparrowl$|\uparrowl|$\downarrow$|\downarrow|
+|$\uparrow$|\uparrow|$\downarrow$|\downarrow|
 |$\updownarrow$|\updownarrow|$\Uparrow$|\Uparrow|
 |$\Downarrow$|\Downarrow|$\Updownarrow$|\Updownarrow|
-|$\nearrow$|\nearrow|$\swarrow$|\swarrow|
-|$\nwarrow$|\nwarrow|$\leadsto$|\leadsto|
+|$\nearrow$|\nearrow|$\searrow$|\searrow|
+|$\swarrow$|\swarrow|$\nwarrow$|\nwarrow|
+|-|\leadsto|
+
+## 定界符
+|算式|Markdown|算式|Markdown|算式|Markdown|
+|--|-----|--|-----|--|-----|
+|$($|(|$)$|)|$\uparrow$|\uparrow|
+|$\downarrow$|\downarrow|$[$|[|$]$|]|
+|$\lbrace$|\lbrace|$\rbrace$|\rbrace|$\updownarrow$|\updownarrow|
+|$\langle$|\langle|$\rangle $|\rangle |$|$|||
+|$\lfloor$|\lfloor|$\rfloor$|\rfloor|$\lceil$|\lceil|
+|$/$|/|$\backslash$|\backslash|$\Updownarrow$|\Updownarrow|
+|$\Uparrow$|\Uparrow|$\Downarrow $|\Downarrow |$\Vert$|\Vert|
+|$\rceil$|\rceil|
 
 
 
