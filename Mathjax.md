@@ -67,6 +67,28 @@ $$
 \end{matrix} \right]
 $$
 
+|算式|Markdown|算式|Markdown|
+|--|-----|--|-----|
+|$\leftarrow$|\leftarrow|$\longleftarrow$|\longleftarrow|
+|$\rightarrow$|\rightarrow|$\longrightarrow$|\longrightarrow|
+|$\leftrightarrow$|\leftrightarrow|$\longleftrightarrow$|\longleftrightarrow|
+|$\Leftarrow$|\Leftarrow|$\Longleftarrow$|\Longleftarrow|
+|$\Rightarrow$|\Rightarrow|$\Longrightarrow$|\Longrightarrow|
+|$\Leftrightarrow$|\Leftrightarrow|$\Longleftrightarrow$|\Longleftrightarrow|
+|$\mapsto$|\mapsto|$\longmapsto$|\longmapsto|
+|$\hookleftarrow$|\hookleftarrow|$\hookrightarrow$|\hookrightarrow|
+|$\ueftharpoonup$|\ueftharpoonup|$\rightharpoonup$|\rightharpoonup|
+|$\leftharpoondown$|\leftharpoondown|$\rightharpoondown$|\rightharpoondown|
+|$\rightleftharpoons$|\rightleftharpoons|$\iff$|\iff|
+|$\uparrowl$|\uparrowl|$\downarrow$|\downarrow|
+|$\updownarrow$|\updownarrow|$\Uparrow$|\Uparrow|
+|$\Downarrow$|\Downarrow|$\Updownarrow$|\Updownarrow|
+|$\nearrow$|\nearrow|$\swarrow$|\swarrow|
+|$\nwarrow$|\nwarrow|$\leadsto$|\leadsto|
+
+
+
+
 
 ## 大型运算符
 |算式|Markdown|算式|Markdown|算式|Markdown|
@@ -112,6 +134,8 @@ $$
 |$X$|X|$\chi$|\chi|
 |$\Psi$|\Psi|$\psi$|\psi|
 |$\Omega$|\Omega|$\omega$|\omega|
+
+
 
 ## 其他符号
 <img src="https://github.com/carlylezqy/Machine_Learning/blob/master/image/%E5%85%B6%E4%BB%96%E7%AC%A6%E5%8F%B7.png">
