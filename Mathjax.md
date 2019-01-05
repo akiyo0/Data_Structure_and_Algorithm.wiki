@@ -1,7 +1,15 @@
 ## 目录
 1. [常用数学公式](https://github.com/carlylezqy/Machine_Learning/wiki/Mathjax#%E5%B8%B8%E7%94%A8%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F)
 2. 微积分 
-
+3. 矩阵
+4. 箭头
+5. 定界符
+6. ------
+7. 大型运算符
+8. 大型定界符
+9. 希腊字符 Greek alphabet
+10. 其他符号
+11. 参考文献
 
 ## 常用数学公式
 * `\cdots`
@@ -124,7 +132,7 @@ $$
 |$\lgroup$|\lgroup|$\rgroup$|\rgroup|
 |$\lmoustache$|\lmoustache|$\rmoustache$|\rmoustache|
 |$\arrowvert$|\arrowvert|$\Arrowvert$|\Arrowvert|
-|$\bracevert$|\bracevert|
+|-|\bracevert|
 
 ## 希腊字符 Greek alphabet
 |大写|Markdown|小写|Markdown
@@ -162,7 +170,7 @@ $$
 <img src="https://github.com/carlylezqy/Machine_Learning/blob/master/image/%E5%85%B6%E4%BB%96%E7%AC%A6%E5%8F%B7.png">
 
 ## 参考页面
-https://blog.csdn.net/jyfu2_12/article/details/79207643
-https://blog.csdn.net/jmh1996/article/details/78289915
-https://blog.csdn.net/testcs_dn/article/details/44229085
+https://blog.csdn.net/jyfu2_12/article/details/79207643<br>
+https://blog.csdn.net/jmh1996/article/details/78289915<br>
+https://blog.csdn.net/testcs_dn/article/details/44229085<br>
 https://segmentfault.com/a/1190000007261752
