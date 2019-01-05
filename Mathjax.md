@@ -81,8 +81,7 @@ $$
 |算式|Markdown|算式|Markdown|算式|Markdown|算式|Markdown|
 |--|-----|--|-----|--|-----|--|-----|
 |$\lgroup$|\lgroup|$\rgroup$|\rgroup|$\lmoustache$|\lmoustache|$\rmoustache$|\rmoustache|
-|$\arrowvert$|\arrowvert|$\Arrowvert$|\Arrowvert|
-|$\bracevert$|\bracevert|
+|$\arrowvert$|\arrowvert|$\Arrowvert$|\Arrowvert|$\bracevert$|\bracevert|
 
 ## 希腊字符 Greek alphabet
 |大写|Markdown|小写|Markdown
