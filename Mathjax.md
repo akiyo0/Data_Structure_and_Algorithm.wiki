@@ -119,10 +119,12 @@ $$
 |$\bigodot$|\bigodot|$\bigoplus$|\bigoplus|$\bigotimes$|\bigotimes|
 
 ## 大型定界符
-|算式|Markdown|算式|Markdown|算式|Markdown|算式|Markdown|
-|--|----|--|----|--|----|--|----|
-|$\lgroup$|\lgroup|$\rgroup$|\rgroup|$\lmoustache$|\lmoustache|$\rmoustache$|\rmoustache|
-|$\arrowvert$|\arrowvert|$\Arrowvert$|\Arrowvert|$\bracevert$|\bracevert|
+|算式|Markdown|算式|Markdown|
+|--|-----|--|-----|
+|$\lgroup$|\lgroup|$\rgroup$|\rgroup|
+|$\lmoustache$|\lmoustache|$\rmoustache$|\rmoustache|
+|$\arrowvert$|\arrowvert|$\Arrowvert$|\Arrowvert|
+|$\bracevert$|\bracevert|
 
 ## 希腊字符 Greek alphabet
 |大写|Markdown|小写|Markdown
