@@ -79,7 +79,7 @@ $$
 
 ## 大型定界符
 |算式|Markdown|算式|Markdown|算式|Markdown|算式|Markdown|
-|--|-----|--|-----|--|-----|--|-----|
+|--|----|--|----|--|----|--|----|
 |$\lgroup$|\lgroup|$\rgroup$|\rgroup|$\lmoustache$|\lmoustache|$\rmoustache$|\rmoustache|
 |$\arrowvert$|\arrowvert|$\Arrowvert$|\Arrowvert|$\bracevert$|\bracevert|
 
