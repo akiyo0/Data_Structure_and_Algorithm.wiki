@@ -99,4 +99,4 @@ $$
 |$\Omega$|\Omega|$\omega$|\omega|
 
 ## 其他符号
-![](https://github.com/carlylezqy/Machine_Learning/blob/master/image/%E5%85%B6%E4%BB%96%E7%AC%A6%E5%8F%B7.png)
+<img src="https://github.com/carlylezqy/Machine_Learning/blob/master/image/%E5%85%B6%E4%BB%96%E7%AC%A6%E5%8F%B7.png">
