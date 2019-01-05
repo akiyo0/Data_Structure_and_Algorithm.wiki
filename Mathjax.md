@@ -1,5 +1,5 @@
 ## 目录
-1. 常用数学公式
+1. [常用数学公式](https://github.com/carlylezqy/Machine_Learning/wiki/Mathjax#%E5%B8%B8%E7%94%A8%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F)
 2. 微积分 
 
 
