@@ -68,6 +68,15 @@ $$
 $$
 
 
+## 大型运算符
+|算式|Markdown|算式|Markdown|算式|Markdown|
+|--|-----|--|-----|--|-----|
+|$\sum$|\sum|$\bigcup$|\bigcup|$\bigvee$|\bigvee|
+|$\prod$|\prod|$\bigcap$|\bigcap|$\bigwedge$|\bigwedge|
+|$\coprod$|\coprod|$\bigsqcup$|\bigsqcup|$\biguplus$|\biguplus|
+|$\int$|\int|$\iiint$|\iiint|$\oint$|\oint|
+|$\bigodot$|\bigodot|$\bigoplus$|\bigoplus|$\bigotimes$|\bigotimes|
+
 ## 希腊字符 Greek alphabet
 |大写|Markdown|小写|Markdown
 |--|-----|--|-----|
